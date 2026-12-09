@@ -193,7 +193,6 @@ If native sharing is unavailable, the application falls back to copying the resu
 - Web Speech API
 - Web Share API
 - Clipboard API
-- ResizeObserver
 - Browser Print API
 
 ### Development
