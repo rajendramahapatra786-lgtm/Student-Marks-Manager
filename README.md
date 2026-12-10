@@ -118,7 +118,6 @@ The speech can include:
 - Percentage
 - Grade
 - PASS / FAIL status
-- Performance remark
 
 The application also supports enabling/disabling result speech.
 
