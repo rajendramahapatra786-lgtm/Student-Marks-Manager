@@ -16,7 +16,7 @@ Student Marks Manager is designed to make student-results calculation simple, in
 
 Instead of using a basic form and plain text output, the project provides a dashboard-style experience with:
 
-- Dynamic subject management
+- Dynamic subject managements
 - Automatic marks and percentage calculation
 - Grade and performance evaluation
 - Subject-wise performance analysis
