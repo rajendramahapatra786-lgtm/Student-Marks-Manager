@@ -25,7 +25,7 @@ Instead of using a basic form and plain text output, the project provides a dash
 - Text-to-speech result announcement
 - LocalStorage-based form persistence
 - Responsive design for desktop, tablet, and mobile
-- Print-friendly result output
+- Print-friendly results output
 
 ---
 
