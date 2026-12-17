@@ -54,7 +54,7 @@ Instead of using a basic form and plain text output, the project provides a dash
 The application automatically calculates:
 
 - Total marks
-- Percentage
+- Percentages
 - Highest marks
 - Lowest marks
 - Grade
