@@ -21,7 +21,7 @@ Instead of using a basic form and plain text output, the project provides a dash
 - Grade and performance evaluation
 - Subject-wise performance analysis
 - PASS / FAIL status
-- Animated result generation
+- Animated result generat
 - Text-to-speech result announcement
 - LocalStorage-based form persistence
 - Responsive design for desktop, tablet, and mobile
