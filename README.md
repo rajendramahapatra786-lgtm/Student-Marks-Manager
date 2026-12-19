@@ -6,7 +6,7 @@ The application allows users to enter student details, manage subjects and marks
 > **Project type:** Frontend Web Application  
 > **Primary technologies:** HTML5 • CSS3 • JavaScript (ES6+)  
 > **Storage:** Browser LocalStorage  
-> **Status:** Completed / Portfolio Project
+> **Status:** Completed / Portfolio Projects
 
 ---
 
