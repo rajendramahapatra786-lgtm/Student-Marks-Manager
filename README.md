@@ -12,7 +12,7 @@ The application allows users to enter student details, manage subjects and marks
 
 ## ✨ Overview
 
-Student Marks Manager is designed to make student-results calculation simple, interactive, and visually engaging.
+Student Marks Manager is designed to make student-result calculation simple, interactive, and visually engaging.
 
 Instead of using a basic form and plain text output, the project provides a dashboard-style experience with:
 
